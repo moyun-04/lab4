@@ -1,0 +1,58 @@
+{
+  "users": [
+    {
+      "firstName": "Daniel",
+      "lastName": "Johnson",
+      "email": "Daniel@xxx.com",
+      "dateOfBirth": "1999-09-19",
+      "address": {
+        "street": "123 Street",
+        "city": "Portland",
+        "state": "Oregon",
+        "zipCode": "97205"
+      },
+      "preferences": {
+        "theme": "dark",
+        "language": "en",
+        "notifications": true,
+        "subscription": true
+      }
+    },
+    {
+      "firstName": "Ava",
+      "lastName": "Smith",
+      "email": "Ava@xxx.com",
+      "dateOfBirth": "1998-11-30",
+      "address": {
+        "street": "789 Street",
+        "city": "Austin",
+        "state": "Texas",
+        "zipCode": "78701"
+      },
+      "preferences": {
+        "theme": "light",
+        "language": "es",
+        "notifications": false,
+        "subscription": false
+      }
+    },
+    {
+      "firstName": "Xiaoming",
+      "lastName": "Wang",
+      "email": "Xiaoming@xxx.com",
+      "dateOfBirth": "1998-02-27",
+      "address": {
+        "street": "Success Street",
+        "city": "Renqiu",
+        "state": "Hebei",
+        "zipCode": "062550"
+      },
+      "preferences": {
+        "theme": "dark",
+        "language": "zh-cn",
+        "notifications": true,
+        "subscription": true
+      }
+    }
+  ]
+}

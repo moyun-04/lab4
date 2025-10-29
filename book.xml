@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogue>
+  <book id="book1">
+    <title>Three Days To See</title>
+    <author>Helen Keller</author>
+    <price>12.99</price>
+  </book>
+  <book id="book2">
+    <title>Oliver Twist</title>
+    <author>Charles Dickens</author>
+    <price>9.99</price>
+  </book>
+  <book id="book3">
+    <title>One Hundred Years of Solitude</title>
+    <author>Gabriel García Márquez</author>
+    <price>14.50</price>
+  </book>
+</catalogue>

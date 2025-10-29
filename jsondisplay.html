@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Profiles</title>
+    <style>
+        .user { border: 1px solid #666; padding: 15px; margin: 10px; border-radius: 8px; }
+        .section { margin: 8px 0; }
+    </style>
+</head>
+<body>
+    <h1>User Profiles</h1>
+    <div id="userContainer"></div>
+
+    <script>
+        fetch('userProfiles.json')
+            .then(response => {
+                if (!response.ok) throw new Error('Fetch error: ' + response.status);
+                return response.json();
+            })
+            .then(data => {
+                const container = document.getElementById('userContainer');
+                data.users.forEach(user => {
+                    container.innerHTML += `
+                        <div class="user">
+                            <h3>${user.firstName} ${user.lastName}</h3>
+                            <div class="section">Email: ${user.email}</div>
+                            <div class="section">DOB: ${user.dateOfBirth}</div>
+                            <div class="section">
+                                Address: ${user.address.street}, ${user.address.city}, 
+                                ${user.address.state} ${user.address.zipCode}
+                            </div>
+                            <div class="section">
+                                Preferences: Theme=${user.preferences.theme}, 
+                                Language=${user.preferences.language}, 
+                                Notifications=${user.preferences.notifications},
+                                Subscribed=${user.preferences.subscription}
+                            </div>
+                        </div>
+                    `;
+                });
+            })
+            .catch(err => console.error('Error:', err));
+    </script>
+</body>
+</html>
